@@ -1,0 +1,44 @@
+[
+  {
+    "id": "hook",
+    "file": "vo/hook.mp3",
+    "target_sec": 12.0,
+    "final_sec": 12.0,
+    "offset_frames": 75
+  },
+  {
+    "id": "dashboard",
+    "file": "vo/dashboard.mp3",
+    "target_sec": 18.0,
+    "final_sec": 18.0,
+    "offset_frames": 135
+  },
+  {
+    "id": "money-list",
+    "file": "vo/money-list.mp3",
+    "target_sec": 30.0,
+    "final_sec": 30.0,
+    "offset_frames": 30
+  },
+  {
+    "id": "rebooking",
+    "file": "vo/rebooking.mp3",
+    "target_sec": 20.0,
+    "final_sec": 19.99,
+    "offset_frames": 30
+  },
+  {
+    "id": "proof",
+    "file": "vo/proof.mp3",
+    "target_sec": 20.0,
+    "final_sec": 20.02,
+    "offset_frames": 15
+  },
+  {
+    "id": "cta",
+    "file": "vo/cta.mp3",
+    "target_sec": 20.0,
+    "final_sec": 19.99,
+    "offset_frames": 0
+  }
+]

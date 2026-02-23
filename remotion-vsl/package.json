@@ -1,0 +1,25 @@
+{
+  "name": "cevlara-vsl",
+  "version": "1.0.0",
+  "description": "Cevlara VSL - The $47K You Can't See",
+  "scripts": {
+    "start": "npx remotion studio",
+    "build": "npx remotion render VSL out/vsl.mp4",
+    "render:hero": "npx remotion render HeroVideo out/hero.mp4",
+    "render:vsl": "npx remotion render VSL out/vsl.mp4"
+  },
+  "dependencies": {
+    "remotion": "^4.0.229",
+    "@remotion/player": "^4.0.229",
+    "react": "18.2.0",
+    "react-dom": "18.2.0"
+  },
+  "devDependencies": {
+    "@remotion/cli": "^4.0.229",
+    "@types/react": "18.2.0",
+    "typescript": "5.4.5"
+  },
+  "remotion": {
+    "entryPoint": "src/index.ts"
+  }
+}
